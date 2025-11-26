@@ -16,8 +16,9 @@ body{
     height: 100vh;
 }
 
+/* --- SIDEBAR --- */
 .sidebar{
-    width: 280px;
+    width: 250px; /* reduzido para ficar mais proporcional */
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: #fff;
     display: flex;
@@ -28,85 +29,91 @@ body{
 }
 
 .header-sidebar{
-    padding: 30px 20px;
+    padding: 25px 15px;
     text-align: center;
     border-bottom: 1px solid rgba(255, 255, 255, 0.5);
 }
 
 .header-sidebar img{
-    width: 150px;
-    border-radius: 25px;
+    width: 120px; /* reduzido */
+    border-radius: 20px;
 }
 
 .header-sidebar h2{
-    font-size: 1.8rem;
-    margin-top: 10px;
+    font-size: 1.5rem; /* menor */
+    margin-top: 8px;
     font-weight: bold; 
 }
 
 .header-sidebar p{
-    font-size: 1rem;
+    font-size: 0.9rem;
     opacity: 0.7;
 }
 
+/* --- MENU --- */
 .nav-menu{
     flex: 1;
-    padding: 20px 0;
+    padding: 15px 0;
     list-style: none;
 }
 
 .nav-item{
-    margin-bottom: 5px;
+    margin-bottom: 4px;
 }
 
 .nav-link{
     display: flex;
     align-items: center;
-    padding: 15px 25px;
+    padding: 12px 20px; /* reduzido */
     color: #fff;
     text-decoration: none;
-    font-size: 1.1rem;
+    font-size: 1rem; /* reduzido */
     transition: all 0.3s;
-    border-left: 3px solid #fff;
+}
+
+.nav-link:hover{
+    border-left: 4px solid #fff;
 }
 
 .nav-link i{
-    font-size: 1.3rem;
-    margin-right: 20px;
+    font-size: 1.1rem; /* ícone menor */
+    margin-right: 15px;
 }
 
+/* --- FOOTER --- */
 .sidebar-footer{
-    padding: 20px;
+    padding: 15px;
     border-top: 1px solid rgba(255, 255, 255, 0.5);
 }
 
 .user-info{
     display: flex;
     align-items: center;
-    margin-bottom: 15px;
-    padding: 10px;
+    margin-bottom: 12px;
+    padding: 8px;
     background-color: rgba(255, 255, 255, 0.1);
     border-radius: 10px;
 }
 
 .user-info i{
-    font-size: 1.3rem;
-    margin-right: 15px;
+    font-size: 1.1rem; /* menor */
+    margin-right: 12px;
 }
 
 .user-info div span{
     display: block;
     font-weight: bold;
+    font-size: 0.9rem;
 }
 
 .user-info div small{
     opacity: 0.8;
-    font-size: 0.8rem;
+    font-size: 0.75rem;
 }
 
 .sidebar-footer button{
     width: 100%;
-    padding: 10px;
+    padding: 8px; /* menor */
     background-color: rgba(255, 255, 255, 0.1);
     color: #fff;
     border-radius: 8px;
@@ -116,10 +123,9 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
+    font-size: 0.9rem;
 }
 .sidebar-footer button:hover{
     background-color: rgba(255, 255, 255, 0.3);
 }
-    
-    
